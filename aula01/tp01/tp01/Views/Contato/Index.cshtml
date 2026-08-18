@@ -1,0 +1,28 @@
+﻿<div class="text-center">
+    @model ListaContatosModel
+
+    <hr />
+    <h2>Lista de contatos</h2>
+    <hr />
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nome</th>
+                <th>Celular</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var contato in Model.Lista.OrderBy(c => c.Nome))
+            {
+                <tr>
+                   <td>@contato.Id</td>
+                   <td>@contato.Nome</td>
+                   <td>@contato.Celular</td>
+                   <td>@contato.Email</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
