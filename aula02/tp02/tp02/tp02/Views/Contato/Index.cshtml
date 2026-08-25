@@ -1,0 +1,67 @@
+﻿@using PhoneNumbers
+@model ContatoViewModel
+<h2>Cadastro de Contatos</h2>
+<form method="post">
+    <table>
+        <tr>
+            <td><label>Nome:</label></td>
+            <td><input type="text" name="NovoContato.Nome" style="width:300px" /></td>
+        </tr> <tr>
+            <td><label>E-Mail:</label></td>
+            <td><input type="email" name="NovoContato.Email" style="width:300px" /></td>
+        </tr> <tr>
+            <td><label>Celular:</label></td>
+            <td><input type="text" name="NovoContato.Celular" style="width:300px" /></td>
+        </tr> <tr>
+            <td><label>Data de Nascimento:</label></td>
+            <td><input type="date" name="NovoContato.DataNascimento" style="width:300px" /></td>
+        </tr> <tr>
+            <td><label>CPF:</label></td>
+            <td><input type="text" maxlength="11" name="NovoContato.CPF" style="width:300px" /></td>
+        </tr> <tr>
+            <td colspan="2" style="text-align:center">
+                <button type="submit"> Adicionar </button>&nbsp;&nbsp;            
+                <button type="button" onclick="window.location='/Home/Index'"> Sair </button>
+            </td>
+        </tr>
+    </table>
+</form>
+<hr />
+<h3>Contatos cadastrados</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>E-Mail</th>
+            <th>Celular</th>
+            <th>Data de Nascimento</th>
+            <th>CPF</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (ContatoModel c in Model.ListaContatos)
+        {
+            var phoneUtil = PhoneNumberUtil.GetInstance();
+            var numeroProto = phoneUtil.Parse(@c.Celular.ToString(), "BR");
+
+            bool valido = phoneUtil.IsValidNumber(numeroProto);
+
+            string formatado = phoneUtil.Format(numeroProto, PhoneNumberFormat.NATIONAL);
+
+            <tr>
+                <td>@c.Id</td>
+                <td>@c.Nome</td>
+                <td>@c.Email</td>
+                <td>@formatado</td>
+                <td>@c.DataNascimento.Year/@c.DataNascimento.Month/@c.DataNascimento.Day</td>
+                <td>@c.CPF</td>
+            </tr>
+        }
+    </tbody>
+</table>
+<label style="font-size:18px; color:brown">@Html.ValidationMessageFor(m => m.NovoContato.Email)</label>
+<label style="font-size:18px; color:brown">@Html.ValidationMessageFor(m => m.NovoContato.Nome)</label>
+<label style="font-size:18px; color:brown">@Html.ValidationMessageFor(m => m.NovoContato.DataNascimento)</label>
+<label style="font-size:18px; color:brown">@Html.ValidationMessageFor(m => m.NovoContato.CPF)</label>
+<label style="font-size:18px; color:brown">@Html.ValidationMessageFor(m => m.NovoContato.Celular)</label>
