@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "wbUVVZ/DV6tbDCdyfLm+KoYyBPu0QaoJkVyQUT8WkvcPNZH4J++6fmBO6MeqCcB8PcGXhgbuOK6/0dzzxjF2Mg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\unisanta\\Desktop\\programacao_servidores\\aula03\\tp03\\tp02\\tp02.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\unisanta\\.nuget\\packages\\docsbrvalidator\\1.4.1\\docsbrvalidator.1.4.1.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\libphonenumber-csharp\\9.0.37\\libphonenumber-csharp.9.0.37.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\messagepack\\3.1.8\\messagepack.3.1.8.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\messagepack.annotations\\3.1.8\\messagepack.annotations.3.1.8.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\messagepackanalyzer\\3.1.8\\messagepackanalyzer.3.1.8.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\microsoft.net.stringtools\\17.11.4\\microsoft.net.stringtools.17.11.4.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\system.collections.immutable\\8.0.0\\system.collections.immutable.8.0.0.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\unisanta\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
